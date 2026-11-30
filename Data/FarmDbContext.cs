@@ -5,7 +5,6 @@ using QuailFarm.Models;
 
 namespace QuailFarm.Data
 {
-
     public class FarmDbContext : DbContext
     {
         public DbSet<FarmRecordEntity> FarmRecords => Set<FarmRecordEntity>();
@@ -30,7 +29,6 @@ namespace QuailFarm.Data
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-
             modelBuilder.Entity<FarmRecordEntity>()
                 .Property(e => e.EggCollectionTime)
                 .HasConversion(
