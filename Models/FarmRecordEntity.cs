@@ -3,6 +3,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace QuailFarm.Models
 {
+
     public class FarmRecordEntity
     {
         [Key]

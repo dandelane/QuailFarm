@@ -3,6 +3,7 @@ using System.Collections.Generic;
 
 namespace QuailFarm.Models
 {
+
     public class DailyReportSummary
     {
         public DateTime Date { get; set; }
@@ -18,9 +19,9 @@ namespace QuailFarm.Models
 
     public class FarmReportRoot
     {
-        public string Title { get; set; } = "ÐžÑ‚Ñ‡ÐµÑ‚ Ð¿Ð¾ Ð¿ÐµÑ€ÐµÐ¿ÐµÐ»Ð¸Ð½Ð¾Ð¼Ñƒ ÐºÐ¾Ð¼Ð¿Ð»ÐµÐºÑÑƒ";
+        public string Title { get; set; } = "Отчет по перепелиному комплексу";
         public DateTime GeneratedAt { get; set; } = DateTime.Now;
-        public string SourceMode { get; set; } = "Ð’ÑÐµ Ð´Ð°Ð½Ð½Ñ‹Ðµ";
+        public string SourceMode { get; set; } = "Все данные";
         public int TotalRecords { get; set; }
         public int TotalEggs { get; set; }
         public double TotalFeedKg { get; set; }

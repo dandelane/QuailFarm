@@ -10,9 +10,19 @@ WPF-приложение для симуляции и учёта перепел�
 - Экспорт отчётов в XML, CSV и JSON
 - Светлая и тёмная тема
 
+## Структура
+
+- `Models` — сущности и DTO
+- `Data` — EF Core / SQLite
+- `Services` — отчёты и хранилище симуляции
+- `ViewModels` — MVVM для ручного учёта
+- `Views` — экран реальной фермы
+
 ## Запуск
 
 ```bash
 dotnet restore
 dotnet run
 ```
+
+Требуется Windows и .NET 8 SDK.

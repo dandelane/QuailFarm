@@ -3,6 +3,7 @@ using System.Xml.Serialization;
 
 namespace QuailFarm.Models
 {
+
     public class FarmRecordDto
     {
         public int Id { get; set; }
@@ -37,7 +38,7 @@ namespace QuailFarm.Models
         }
 
         public string Notes { get; set; } = "";
-        public string Source { get; set; } = "Ð ÑƒÑ‡Ð½Ð¾Ð¹ Ð²Ð²Ð¾Ð´";
+        public string Source { get; set; } = "Ручной ввод";
 
         public double EggLayingRate => FemaleCount > 0
             ? Math.Round(((double)EggsCollected / FemaleCount) * 100.0, 1)
@@ -55,7 +56,7 @@ namespace QuailFarm.Models
             ? Math.Round(WaterGivenMl / TotalBirds, 1)
             : 0.0;
 
-        public static FarmRecordDto FromEntity(FarmRecordEntity entity, string source = "Ð ÑƒÑ‡Ð½Ð¾Ð¹ Ð²Ð²Ð¾Ð´")
+        public static FarmRecordDto FromEntity(FarmRecordEntity entity, string source = "Ручной ввод")
         {
             return new FarmRecordDto
             {

@@ -3,13 +3,14 @@ using QuailFarm.Models;
 
 namespace QuailFarm.Services
 {
+
     public static class SimulationDataStore
     {
         public static List<FarmRecordDto> SimulationHistory { get; } = new();
 
         public static void AddRecord(FarmRecordDto dto)
         {
-            dto.Source = "Ð¡Ð¸Ð¼ÑƒÐ»ÑÑ†Ð¸Ñ";
+            dto.Source = "Симуляция";
             SimulationHistory.Add(dto);
         }
 
