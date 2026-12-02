@@ -1,4 +1,4 @@
 * text=auto
-*.cs text diff=csharp
-*.xaml text
-*.csproj text
+*.cs text diff=csharp linguist-language=C#
+*.xaml text linguist-language=C#
+*.csproj text linguist-language=C#
