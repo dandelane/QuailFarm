@@ -26,3 +26,6 @@ dotnet run
 ```
 
 Требуется Windows и .NET 8 SDK.
+
+Приложение рассчитано на запуск в Visual Studio / dotnet run под Windows.
+
